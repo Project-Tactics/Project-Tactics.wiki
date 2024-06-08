@@ -1,5 +1,3 @@
-# Coding Style
-
 ### C++
 #### EditorConfig
 - You can inspect the `.editorconfig` file to know more about the formatting rules.
