@@ -8,5 +8,4 @@ Welcome to the Open Tactica wiki!
 - [Coding Style](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Coding-Style)
 - [Resources](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework-:-Resources)
 
-### Open Tactica
 
