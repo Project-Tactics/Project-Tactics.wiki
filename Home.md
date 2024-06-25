@@ -2,6 +2,9 @@ Welcome to the Open Tactica wiki!
 
 **Open Tactica** allows players to dive into custom battles inspired by classic turn-based strategy JRPGs like Final Fantasy Tactics. Players can create and share their own battles and events, with deep customization options for characters, skills, and classes.
 
+### Design/Vision
+- [Design Reference](https://github.com/Project-Tactics/Project-Tactics/wiki/Design-Reference)
+
 ### Framework/Contribute Documentation
 - [Setup & Build](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework-:-Setup)
 - [Project Structure](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Project-Structure)
