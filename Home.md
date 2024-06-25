@@ -5,7 +5,7 @@ Welcome to the Open Tactica wiki!
 ### Design/Vision
 - [Design Reference](https://github.com/Project-Tactics/Project-Tactics/wiki/Design-Reference)
 
-### Framework/Contribute Documentation
+### Framework/Contribution
 - [Setup & Build](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework-:-Setup)
 - [Project Structure](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Project-Structure)
 - [Coding Style](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Coding-Style)
