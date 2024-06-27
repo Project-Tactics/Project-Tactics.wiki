@@ -1,6 +1,6 @@
-The project is organized into four main layers:
-
 # Code
+The project is organized into four main layers: _Application, Engine, Libs, Thirdparty_
+
 ## Application
 This typically represents the executable project of the game. For `Open Tactica`, it includes the entire framework designed to run the Tactical RPG battles. An application can be directly dependent on ThirdParty, Libs or Engine layer without restriction. The code is located under [src/Apps/OpenTactica](https://github.com/Project-Tactics/Project-Tactics/tree/main/src/Apps/OpenTactica)
 
