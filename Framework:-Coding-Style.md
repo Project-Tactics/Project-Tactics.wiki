@@ -1,7 +1,7 @@
 ### C++
 #### clang-format
 - You can inspect the `.clang-format` file to know more about the formatting rules.
-- The file is located under [./src/](https://github.com/Project-Tactics/Project-Tactics/tree/main/src) folder
+- The file is located under [./src/](https://github.com/Project-Tactics/Project-Tactics/blob/main/src/.clang-format) folder
 - Enable the `format on save` and clang-format option on your IDE.
 #### Spacing
 - Use 4 spaces for indentation.
