@@ -1,7 +1,8 @@
 ### C++
-#### EditorConfig
-- You can inspect the `.editorconfig` file to know more about the formatting rules.
-- Enable the `format on save` option on your IDE. Just be sure you're not overwriting the default rules.
+#### clang-format
+- You can inspect the `.clang-format` file to know more about the formatting rules.
+- The file is located under [./src/](https://github.com/Project-Tactics/Project-Tactics/tree/main/src) folder
+- Enable the `format on save` and clang-format option on your IDE.
 #### Spacing
 - Use 4 spaces for indentation.
 - Place the opening brace `{` on the same line as the function or control statement.
