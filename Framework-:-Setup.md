@@ -17,5 +17,5 @@ cd .\build\src\Apps\OpenTactica\Debug
 ```
 ### Run Unit Tests
 ```
-ctest --output-on-failure --test-dir .\build\Debug\src\Apps\ProjectTactics_UnitTests\
+ctest --output-on-failure --test-dir .\build\src\Apps\ProjectTactics_UnitTests\Debug
 ```
