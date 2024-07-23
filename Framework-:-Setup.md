@@ -13,7 +13,7 @@ cmake --build ./build --config Debug
 ### Run Samples App
 ```
 cd .\build\src\Apps\Samples\Debug
-.\OpenTactica.exe
+.\Samples.exe
 ```
 ### Run Game
 ```
