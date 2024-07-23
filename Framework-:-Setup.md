@@ -10,6 +10,11 @@ cmake -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CONFIGU
 ```bash
 cmake --build ./build --config Debug
 ```
+### Run Samples App
+```
+cd .\build\src\Apps\Samples\Debug
+.\OpenTactica.exe
+```
 ### Run Game
 ```
 cd .\build\src\Apps\OpenTactica\Debug
