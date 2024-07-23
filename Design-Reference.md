@@ -7,5 +7,5 @@ The intent of this project is to take inspiration from the gameplay battle of Fi
 
 - [Final Fantasy Tactics Wiki](https://finalfantasy.fandom.com/wiki/Final_Fantasy_Tactics)
 - [Final Fantasy Tactics Full Game Walkthrough (Video)](https://youtu.be/8AIsju_KT-E?si=f9WIoEi8qWDf-And)
-- [Final Fantasy Tactics All Spells](https://youtu.be/8ZGdPSwmpGY)
+- [Final Fantasy Tactics All Abilities](https://youtu.be/8ZGdPSwmpGY)
 - [Final Fantasy Tactics All Summons](https://www.youtube.com/watch?v=bTi1R0bTq7A)
