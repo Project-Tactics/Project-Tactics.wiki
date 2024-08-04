@@ -30,7 +30,5 @@
 - Use comments to give indication of something that could be improved. Provide a github issue link so we can properly keep track of it.
 - Use comments to specify `TODO` in the form of `TODO(GithubUsername) MESSAGE`. If you can, provide a github issue link.
 - Do not keep commented code around, just get rid of those lines.
-#### Control Structures
-- Place the else statement on the same line as the closing brace of the if block.
 ### CMake
 Remember to treat CMake files as code; they should be reviewed and properly commented.
