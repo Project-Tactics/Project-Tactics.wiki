@@ -10,3 +10,6 @@ Welcome to the Open Tactica wiki!
 - [Project Structure](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Project-Structure)
 - [Coding Style](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework:-Coding-Style)
 - [Resources](https://github.com/Project-Tactics/Project-Tactics/wiki/Framework-:-Resources)
+
+### Other
+- [Tools](https://github.com/Project-Tactics/Project-Tactics/wiki/Tools)
